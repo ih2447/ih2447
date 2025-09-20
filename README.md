@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+My name is Isis, nice t meet you all! 
 <!--
 **ih2447/ih2447** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
